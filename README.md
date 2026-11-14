@@ -1,5 +1,5 @@
 # AFTERGLOW
-Arduino based 4-zone automotive addressable LED lighting controller
+Arduino based 4-zone automotive addressable LED underglow controller
 
 AFTERGLOW takes inspiration from the underglow culture from the neon tubes of the early 2000s and implements the same idea with modern hardware.
 Originally developed for a Subaru Legacy BR9, AFTERGLOW replaces a conventional underglow controller (gross cheap remote) with the factory SI-DRIVE switch.
