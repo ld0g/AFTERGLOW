@@ -49,7 +49,7 @@ More inputs need more modes, which were filled with CHAOS, BLACKOUT and KAWAII.
 Developed on a printer paper box with lights and a breadboard stuck to it. Many fun evenings were had playing about seeing how the effects work in the real world. Timings were tuned and fadeouts implemented to reduce  jankiness.
 
 
-If you are installing AFTERGLOW, I would love to see the results. Please share your platforms, input choices, vehicles, builds. This doesn't even have to go on a car...
+AFTERGLOW is free forever. Open source is love. Apply whatever license makes sense to you. If you are installing AFTERGLOW, I would love to see the results. Please share your platforms, input choices, vehicles, builds. This doesn't even have to go on a car...
 
 
 Bill of Materials available here: https://docs.google.com/spreadsheets/d/e/2PACX-1vTIaVkaSId0hrcENt84Ni62hVzubEOdKIwOe27fYgGHZ9x7C3Fn4X1Z6HvcRz9bwQK1ABo7URfjNRKh/pubhtml?gid=0&single=true
