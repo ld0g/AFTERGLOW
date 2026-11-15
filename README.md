@@ -7,6 +7,13 @@ Originally developed for a Subaru Legacy BR9, AFTERGLOW replaces a conventional 
 Project status: 
 AFTERGLOW v1.0 - hardware implementation on a real car and any final niggles fixed.
 
+Ideas for 2.0:  
+-indicator integration: amber sweep on the corners triggered by indicator signal  
+-proximity/welcome: tap into the welcome light function to trigger lights, revert to stealth when doors closed
+-status indicator: an rgb in the cabin which changes colour based on mode  
+-KIRAMEKI integration: TBC ;)  
+-music reactivitiy  
+
 Hardware:
 -Arduino Nano Every
 -Waterproof enclosure
